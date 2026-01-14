@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Talabachi</string>
+
+    <!-- Umumiy -->
+    <string name="add">Qo\'shish</string>
+    <string name="save">Saqlash</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="delete">O\'chirish</string>
+    <string name="edit">Tahrirlash</string>
+    <string name="call">Qo\'ng\'iroq</string>
+    <string name="no_data">Ma\'lumotlar mavjud emas</string>
+
+
+    <!-- Dars jadvali -->
+    <string name="schedule_title">Dars jadvali</string>
+    <string name="create_schedule">Dars jadvalini yaratish</string>
+    <string name="no_lessons_today">Bu kunda darslar mavjud emas</string>
+    <string name="lesson_name">Fan nomi</string>
+    <string name="lesson_type">Dars turi</string>
+    <string name="para">Para</string>
+    <string name="teacher_name">O\'qituvchi</string>
+    <string name="room">Xona</string>
+    <string name="select_day">Kunni tanlang</string>
+    <string name="fill_room_number">Xona raqamini kiriting"></string>
+    <string name="mon">Dush</string>
+    <string name="teachr">O\'qituvchi:</string>
+    <string name="rum">Xona:</string>
+    <string name="pa1">1-para (08:30 – 09:50)</string>
+    <string name="pa2">2-para (10:00 – 11:20)</string>
+    <string name="pa3">3-para (12:00 – 13:20)</string>
+    <string name="pa4">4-para (13:30 – 14:50)</string>
+    <string name="pa">-para</string>
+    <string name="success_lesson_saved">Dars muvaffaqiyatli saqlandi</string>
+    <string name="success_lesson_two_weeks">Dars 2 hafta uchun saqlandi</string>
+    <string name="error_pair_busy">-para band! Iltimos, boshqa para tanlang.</string>
+    <string name="this_week">Bu haftada </string>
+    <string name="next_week">Kelasi haftada </string>
+    <string name="last_week">Oldingi hafta</string>
+    <string name="next_wek">Keyingi hafta</string>
+    <string name="next_week_repeat">Keyingi haftaga ham nusxalash</string>
+    <string name="weeks">Haftalar</string>
+
+    <!-- O'qituvchilar -->
+    <string name="teachers_title">O\'qituvchilar</string>
+    <string name="add_teacher">O\'qituvchi qo\'shish</string>
+    <string name="teacher_subject">Fan nomi</string>
+    <string name="teacher_phone">Telefon raqami (+998 bilan)</string>
+    <string name="fill_teacher_name">O\'qituvchi ismini kiriting</string>
+    <string name="fill_subject_name">Fan nomini kiriting</string>
+    <string name="fill_phone_number">Telefon raqamini kiriting</string>
+    <string name="enter_full_phone_number">Telefon raqamini to\'liq kiriting</string>
+    <string name="sbjct">Fan:</string>
+    <string name="phne">Telefon raqami kiritilmagan</string>
+    <string name="sv">O\'qituvchi qo\'shildi</string>
+    <string name="teacher_deleted">O\'qituvchi o\'chirildi</string>
+    <string name="lecture">Maruza</string>
+    <string name="phn">Telefon raqam</string>
+
+    <!-- Eslatmalar -->
+    <string name="reminders_title">Eslatmalar</string>
+    <string name="add_reminder">Yangi topshiriq</string>
+    <string name="reminder_subject">Fan nomi</string>
+    <string name="reminder_note">Izoh</string>
+    <string name="select_time">Vaqtni belgilang</string>
+    <string name="date_time">Sana, vaqt</string>
+    <string name="task">Topshiriq nomi</string>
+    <string name="comment">Izoh</string>
+    <string name="delete_task">Eslatma o\'chirildi</string>
+    <string name="fill_gap">Sarlavha kiriting</string>
+    <string name="comm">Izoh:</string>
+    <string name="task_remindr">Topshiriq Eslatmalari</string>
+    <string name="lesson_remindr">Dars Eslatmalari</string>
+    <string name="success_alarm">Eslatma muvaffaqiyatli rejalashtirildi</string>
+    <string name="error_past_time">Vaqt xato tanlandi (o\'tib ketgan vaqt)</string>
+
+    <!-- Sozlamalar -->
+    <string name="settings_title">Sozlamalar</string>
+    <string name="language">Ilova tili</string>
+    <string name="dark_mode">Qorong\'u rejim</string>
+    <string name="clear_data">Ma\'lumotlarni tozalash</string>
+    <string name="creator">Yaratuvchi</string>
+    <string name="ce">CE World</string>
+    <string name="attention">Ilovadagi barcha ma\'lumotlar butunlay o\'chib ketadi. Bu amalni ortga qaytarib bo\'lmaydi. Davom etasizmi?</string>
+    <string name="cleared_succ">Barcha ma\'lumotlar tozalandi!</string>
+    <string name="yes">Ha</string>
+    <string name="no">Yo\'q</string>
+
+    <!-- Til nomlari -->
+    <string name="lang_uz">O\'zbek</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+</resources>

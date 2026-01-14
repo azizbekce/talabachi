@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_schedule">
+
+    <fragment
+        android:id="@+id/nav_schedule"
+        android:name="com.ce.talabachi.ScheduleFragment"
+        android:label="@string/schedule_title"
+        tools:layout="@layout/fragment_schedule" />
+
+    <fragment
+        android:id="@+id/nav_teachers"
+        android:name="com.ce.talabachi.TeachersFragment"
+        android:label="@string/teachers_title"
+        tools:layout="@layout/fragment_teachers" />
+
+    <fragment
+        android:id="@+id/nav_reminders"
+        android:name="com.ce.talabachi.RemindersFragment"
+        android:label="@string/reminders_title"
+        tools:layout="@layout/fragment_reminders" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.ce.talabachi.SettingsFragment"
+        android:label="@string/settings_title"
+        tools:layout="@layout/fragment_settings" />
+</navigation>

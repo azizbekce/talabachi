@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="lesson_types">
+        <item>Lecture</item>
+        <item>Practice</item>
+        <item>Laboratory</item>
+    </string-array>
+
+    <string-array name="paras">
+        <item>1st pair (08:30 – 09:50)</item>
+        <item>2nd pair (10:00 – 11:20)</item>
+        <item>3rd pair (12:00 – 13:20)</item>
+        <item>4th pair (13:30 – 14:50)</item>
+    </string-array>
+
+        <string-array name="lesson_labels">
+            <item>Lesson started!</item>
+            <item>5 minutes until lesson starts</item>
+            <item>10 minutes until lesson starts</item>
+        </string-array>
+
+        <string-array name="task_labels">
+            <item>Task deadline expired!</item>
+            <item>5 minutes until task deadline</item>
+            <item>10 minutes until task deadline</item>
+            <item>15 minutes until task deadline</item>
+            <item>1 hour until task deadline</item>
+            <item>1 day until task deadline</item>
+            <item>2 days until task deadline</item>
+            <item>3 days until task deadline</item>
+        </string-array>
+</resources>

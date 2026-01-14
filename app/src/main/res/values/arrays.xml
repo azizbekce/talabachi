@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="lesson_types">
+        <item>Maruza</item>
+        <item>Amaliy</item>
+        <item>Laboratoriya</item>
+    </string-array>
+
+    <string-array name="paras">
+        <item>1-para (08:30 – 09:50)</item>
+        <item>2-para (10:00 – 11:20)</item>
+        <item>3-para (12:00 – 13:20)</item>
+        <item>4-para (13:30 – 14:50)</item>
+    </string-array>
+
+    <!-- Dars eslatmalari -->
+    <string-array name="lesson_labels">
+        <item>Dars boshlandi!</item>
+        <item>Dars boshlanishiga 5 daqiqa qoldi</item>
+        <item>Dars boshlanishiga 10 daqiqa qoldi</item>
+    </string-array>
+
+    <!-- Topshiriq eslatmalari -->
+    <string-array name="task_labels">
+        <item>Topshiriq muddati tugadi!</item>
+        <item>Topshiriq muddati tugashiga 5 daqiqa qoldi</item>
+        <item>Topshiriq muddati tugashiga 10 daqiqa qoldi</item>
+        <item>Topshiriq muddati tugashiga 15 daqiqa qoldi</item>
+        <item>Topshiriq muddati tugashiga 1 soat qoldi</item>
+        <item>Topshiriq muddati tugashiga 1 kun qoldi</item>
+        <item>Topshiriq muddati tugashiga 2 kun qoldi</item>
+        <item>Topshiriq muddati tugashiga 3 kun qoldi</item>
+    </string-array>
+</resources>

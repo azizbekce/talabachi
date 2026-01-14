@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_theme_onPrimary">
+
+    <!-- Orqa fondagi suzuvchi ikonkalarni ushlab turuvchi konteyner -->
+    <RelativeLayout
+        android:id="@+id/iconsContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Markaziy kontent (Logo + App Name) -->
+    <LinearLayout
+        android:id="@+id/centerContent"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:alpha="0">
+
+        <ImageView
+            android:id="@+id/imgLogo"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:src="@mipmap/ic_launcher"
+            android:scaleType="centerInside" />
+
+        <TextView
+            android:id="@+id/tvAppName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/md_theme_primary"
+            android:layout_marginTop="12dp"
+            android:fontFamily="sans-serif-black"/>
+    </LinearLayout>
+
+    <!-- Pastdagi yozuvlar -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_gravity="bottom|center_horizontal"
+        android:gravity="center_horizontal"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:id="@+id/tvCE21"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CE-21"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/md_theme_primary"/>
+
+        <TextView
+            android:id="@+id/tvAzizbekce"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="azizbekce"
+            android:textSize="15sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="2dp"/>
+    </LinearLayout>
+
+</FrameLayout>

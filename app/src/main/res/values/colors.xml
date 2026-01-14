@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 Indigo + Pink palette -->
+    <color name="md_theme_primary">#3F51B5</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#E8EAF6</color>
+    <color name="md_theme_secondary">#FF4081</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_background">#FAFAFA</color>
+    <color name="md_theme_surface">#FFFFFF</color>
+    <color name="md_theme_onSurface">#000000</color>
+    <color name="md_theme_error">#B00020</color>
+    <color name="icon_primary">#FF000000</color>
+    <color name="ripple_effect">#42000000</color>
+    <color name="call_green">#2ECC71</color>
+
+    <!-- Qo'shimcha ranglar -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="red_dot">#F44336</color> <!-- Eslatma belgisi -->
+    <color name="divider">#BDBDBD</color>
+
+    <!-- Para ranglari (chiroyli farqlash uchun) -->
+    <color name="para_1">#2196F3</color> <!-- Blue -->
+    <color name="para_2">#4CAF50</color> <!-- Green -->
+    <color name="para_3">#FF9800</color> <!-- Orange -->
+    <color name="para_4">#9C27B0</color> <!-- Purple -->
+</resources>

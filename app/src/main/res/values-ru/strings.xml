@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Talabachi</string>
+    <string name="add">Добавить</string>
+    <string name="save">Сохранить</string>
+    <string name="cancel">Отмена</string>
+    <string name="delete">Удалить</string>
+    <string name="edit">Редактировать</string>
+    <string name="call">Позвонить</string>
+    <string name="no_data">Нет данных</string>
+
+    <string name="schedule_title">Расписание</string>
+    <string name="create_schedule">Создать расписание</string>
+    <string name="no_lessons_today">На сегодня нет занятий</string>
+    <string name="lesson_name">Название предмета</string>
+    <string name="lesson_type">Тип занятия</string>
+    <string name="para">Пара</string>
+    <string name="teacher_name">Преподаватель</string>
+    <string name="room">Аудитория</string>
+    <string name="select_day">Выберите день</string>
+    <string name="fill_room_number">Заполните номер аудитории</string>
+    <string name="mon">Пн</string>
+    <string name="teachr">Преподаватель: </string>
+    <string name="rum">Аудитория: </string>
+    <string name="pa1">1-пара (08:30 – 09:50)</string>
+    <string name="pa2">2-пара (10:00 – 11:20)</string>
+    <string name="pa3">3-пара (12:00 – 13:20)</string>
+    <string name="pa4">4-пара (13:30 – 14:50)</string>
+    <string name="pa">-пара</string>
+    <string name="success_lesson_saved">Занятие успешно сохранено</string>
+    <string name="success_lesson_two_weeks">Занятие сохранено на две недели</string>
+    <string name="error_pair_busy">-пара занята! Пожалуйста, выберите другую пару.</string>
+    <string name="this_week">Эта неделя </string>
+    <string name="next_week">Следующая неделя </string>
+    <string name="last_week">Предыдущая неделя</string>
+    <string name="next_wek">Следующая неделя</string>
+    <string name="next_week_repeat">Копировать и на следующую неделю</string>
+    <string name="weeks">Недели</string>
+
+    <string name="teachers_title">Преподаватели</string>
+    <string name="add_teacher">Добавить преподавателя</string>
+    <string name="teacher_subject">Предмет</string>
+    <string name="teacher_phone">Номер телефона (+998)</string>
+    <string name="fill_teacher_name">Заполните имя преподавателя</string>
+    <string name="fill_subject_name">Заполните название предмета</string>
+    <string name="fill_phone_number">Введите номер телефона</string>
+    <string name="enter_full_phone_number">Введите полный номер телефона</string>
+    <string name="sbjct">Предмет: </string>
+    <string name="phne">Номер телефона не введен</string>
+    <string name="sv">Преподаватель добавлен</string>
+    <string name="teacher_deleted">Преподаватель удален</string>
+    <string name="lecture">Лекция</string>
+    <string name="phn">Номер телефона</string>
+
+    <string name="reminders_title">Напоминания</string>
+    <string name="add_reminder">Новое задание</string>
+    <string name="reminder_subject">Предмет</string>
+    <string name="reminder_note">Комментарий</string>
+    <string name="select_time">Установить время</string>
+    <string name="date_time">Дата, время</string>
+    <string name="task">Название задания</string>
+    <string name="comment">Комментарий</string>
+    <string name="delete_task">Удаление задания</string>
+    <string name="fill_gap">Заполните поле</string>
+    <string name="comm">Комментарий: </string>
+    <string name="task_remindr">Напоминания по заданиям</string>
+    <string name="lesson_remindr">Напоминания по занятиям</string>
+    <string name="success_alarm">Напоминание успешно установлено</string>
+    <string name="error_past_time">Время введено неверно (прошедшее время)</string>
+
+    <string name="settings_title">Настройки</string>
+    <string name="language">Язык приложения</string>
+    <string name="dark_mode">Темный режим</string>
+    <string name="clear_data">Очистить данные</string>
+    <string name="creator">Разработчик</string>
+    <string name="ce">CE World</string>
+    <string name="attention">Все данные будут удалены навсегда. Это действие нельзя отменить. Продолжить?</string>
+    <string name="cleared_succ">Данные успешно очищены!</string>
+    <string name="yes">Да</string>
+    <string name="no">Нет</string>
+
+    <string name="lang_uz">O\'zbek</string>
+    <string name="lang_ru">Русский</string>
+    <string name="lang_en">English</string>
+</resources>
